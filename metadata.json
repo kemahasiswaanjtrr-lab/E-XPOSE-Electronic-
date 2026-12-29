@@ -1,0 +1,6 @@
+{
+  "name": "SI-UTAMA JTRR",
+  "description": "Sistem Informasi Ujian Tugas Akhir & Skripsi - Jurusan Teknik Radiodiagnostik dan Radioterapi Poltekkes Kemenkes Semarang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
